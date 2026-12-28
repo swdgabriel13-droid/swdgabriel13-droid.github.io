@@ -1,11 +1,110 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <title>Vibe Tok</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Tok — Site Oficial</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b0b12;
+      color: #f4f4f8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: #151521;
+      border: 1px solid #26263a;
+      border-radius: 20px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #ff3e7f, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p {
+      color: #b8b8cc;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-bottom: 12px;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary {
+      background: linear-gradient(90deg, #ff3e7f, #8b5cf6);
+      color: #ffffff;
+    }
+    .links {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid #26263a;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .links a {
+      color: #c4b5fd;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .links a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      color: #7c7c96;
+    }
+  </style>
 </head>
 <body>
-  <h1>Vibe Tok</h1>
-  <p>Site oficial do desenvolvedor.</p>
+  <main class="card">
+    <h1>Vibe Tok</h1>
+    <p>Música, vídeos curtos e comunidade num só lugar. Descubra criadores, ouça faixas e partilhe momentos.</p>
+
+    <a
+      class="btn btn-primary"
+      href="https://play.google.com/store/apps/details?id=com.aistudio.vibetok.mzvk"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Baixar na Google Play
+    </a>
+
+    <nav class="links" aria-label="Documentos legais">
+      <a href="https://swdgabriel13-droid.github.io/vibe-tok-legal/politica-de-privacidade-vibe-tok.html">
+        Política de Privacidade
+      </a>
+      <a href="https://swdgabriel13-droid.github.io/vibe-tok-legal/termos-de-utilizacao-vibe-tok.html">
+        Termos de Utilização
+      </a>
+      <a href="https://swdgabriel13-droid.github.io/vibe-tok-legal/politica-de-comunidade-vibe-tok.html">
+        Política de Comunidade
+      </a>
+      <a href="/app-ads.txt">app-ads.txt</a>
+    </nav>
+
+    <footer>
+      Contato: <a href="mailto:swdgabriel13@gmail.com" style="color:#a5a5c2;">swdgabriel13@gmail.com</a><br />
+      &copy; 2026 Vibe Tok
+    </footer>
+  </main>
 </body>
 </html>
